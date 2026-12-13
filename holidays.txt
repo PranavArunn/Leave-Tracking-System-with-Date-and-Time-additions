@@ -1,0 +1,3 @@
+# One holiday per line, yyyy-MM-dd. Edit these examples to match your calendar.
+2026-12-25
+2027-01-01
